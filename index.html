@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AYZAL PAINTS | Asian Paints Wholesale & Retail Kaliakkavilai</title>
+  <meta name="description" content="AYZAL PAINTS - Authorised retailer & wholesaler of genuine Asian Paints products in Kaliakkavilai, Tamil Nadu. Quality interior & exterior wall paints, primers, enamels, waterproofing, wall putty at wholesale prices.">
+  <meta name="keywords" content="Asian Paints Kaliakkavilai, AYZAL PAINTS, Paint shop Kaliakkavilai, Asian Paints wholesale Tamil Nadu, Interior paint, Exterior paint, Waterproofing, Wall Putty">
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- GSAP 3 & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. TOP ANNOUNCEMENT BAR
+       ========================================================================== -->
+  <div class="announcement-bar">
+    <div class="container announcement-content">
+      <div class="announcement-text">
+        <i class="fa-solid fa-sparkles"></i>
+        <span>Quality Paints • Best Prices • Wholesale & Retail</span>
+      </div>
+      <div class="announcement-info">
+        <span><i class="fa-solid fa-location-dot"></i> Kaliakkavilai, Tamil Nadu</span>
+        <a href="tel:+919600202863"><i class="fa-solid fa-phone"></i> +91 96002 02863</a>
+        <a href="https://wa.me/919600202863" target="_blank"><i class="fa-brands fa-whatsapp"></i> Chat Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       2. HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="navbar-header">
+    <div class="container navbar-container">
+      <a href="#home" class="brand-logo" id="mainLogo" aria-label="AYZAL PAINTS Home">
+        <div class="logo-icon">
+          <i class="fa-solid fa-fill-drip"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">AYZAL <span>PAINTS</span></span>
+          <span class="logo-subtitle">Asian Paints Wholesale & Retail</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#categories" class="nav-link">Products</a>
+        <a href="#showcase" class="nav-link">Asian Paints</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#inspiration" class="nav-link">Ideas</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+  <div class="mobile-nav" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <div class="logo-title">AYZAL <span>PAINTS</span></div>
+      <button class="mobile-nav-close" id="mobileCloseBtn" aria-label="Close Navigation Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="#home" class="mobile-menu-item">Home</a>
+      <a href="#about" class="mobile-menu-item">About Us</a>
+      <a href="#categories" class="mobile-menu-item">Products</a>
+      <a href="#showcase" class="mobile-menu-item">Asian Paints Showcase</a>
+      <a href="#services" class="mobile-menu-item">Services</a>
+      <a href="#inspiration" class="mobile-menu-item">Inspiring Ideas</a>
+      <a href="#contact" class="mobile-menu-item">Contact Store</a>
+    </div>
+    <div class="mobile-menu-actions">
+      <a href="https://wa.me/919600202863" target="_blank" class="btn btn-whatsapp mobile-menu-item">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+      </a>
+      <a href="tel:+919600202863" class="btn btn-call mobile-menu-item">
+        <i class="fa-solid fa-phone"></i> Call Store Now
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         3. HERO SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge gsap-hero-badge">
+              <i class="fa-solid fa-certificate"></i> Genuine Asian Paints • Kaliakkavilai
+            </div>
+            <h1 class="hero-title gsap-hero-title">
+              Bring Your Walls to Life with the <span>Right Colours</span>
+            </h1>
+            <p class="hero-subheading gsap-hero-subheading">
+              Quality Asian Paints products at competitive wholesale and retail prices in Kaliakkavilai. Complete painting solutions for homes, offices, and commercial projects.
+            </p>
+            <div class="hero-actions gsap-hero-actions">
+              <a href="#categories" class="btn btn-primary" id="heroExploreBtn">
+                <i class="fa-solid fa-paint-roller"></i> Explore Products
+              </a>
+              <a href="#contact" class="btn btn-outline" style="color: white; border-color: rgba(255,255,255,0.4);" id="heroQuoteBtn">
+                <i class="fa-solid fa-calculator"></i> Get a Quote
+              </a>
+            </div>
+
+            <div class="hero-trust-bar gsap-hero-trust">
+              <div class="trust-item">
+                <i class="fa-solid fa-circle-check"></i> 100% Genuine Products
+              </div>
+              <div class="trust-item">
+                <i class="fa-solid fa-tags"></i> Wholesale Rates
+              </div>
+              <div class="trust-item">
+                <i class="fa-solid fa-truck-fast"></i> Local Delivery
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper gsap-hero-image">
+            <div class="hero-image-card">
+              <img src="assets/images/ayzal_storefront.jpg" alt="AYZAL PAINTS Storefront Kaliakkavilai Asian Paints Store" width="600" height="480">
+            </div>
+            <div class="hero-floating-badge">
+              <div class="floating-icon">
+                <i class="fa-solid fa-store"></i>
+              </div>
+              <div>
+                <div class="floating-title">Wholesale & Retail</div>
+                <div class="floating-desc">Kaliakkavilai, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. TRUST / HIGHLIGHTS SECTION
+         ========================================================================== -->
+    <section class="highlights-section">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-card gsap-reveal-highlight">
+            <div class="highlight-icon-box">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="highlight-title">Genuine Paint Products</h3>
+            <p class="highlight-desc">100% authentic Asian Paints emulsions, primers, and coatings direct from verified supply chains.</p>
+          </div>
+
+          <div class="highlight-card gsap-reveal-highlight">
+            <div class="highlight-icon-box">
+              <i class="fa-solid fa-boxes-stacked"></i>
+            </div>
+            <h3 class="highlight-title">Wholesale & Retail</h3>
+            <p class="highlight-desc">Whether buying a single 1-liter bucket or bulk order for whole building projects, we supply at best margins.</p>
+          </div>
+
+          <div class="highlight-card gsap-reveal-highlight">
+            <div class="highlight-icon-box">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <h3 class="highlight-title">Competitive Pricing</h3>
+            <p class="highlight-desc">Unbeatable wholesale rates in Kaliakkavilai for homeowners, painting contractors, and property builders.</p>
+          </div>
+
+          <div class="highlight-card gsap-reveal-highlight">
+            <div class="highlight-icon-box">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3 class="highlight-title">Local Customer Support</h3>
+            <p class="highlight-desc">Personalized colour consultation, quantity estimation, and product guidance right at our Kaliakkavilai shop.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. ABOUT AYZAL PAINTS
+         ========================================================================== -->
+    <section class="section-padding" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-column gsap-reveal-about-img">
+            <div class="about-img-frame">
+              <img src="assets/images/about_store.jpg" alt="AYZAL PAINTS Consultation Counter" width="600" height="420">
+            </div>
+            <div class="about-experience-card">
+              <div class="about-exp-number">#1 Choice</div>
+              <div class="about-exp-text">In Kaliakkavilai Region</div>
+            </div>
+          </div>
+
+          <div class="about-text-column gsap-reveal-about-text">
+            <div class="badge-pill">
+              <i class="fa-solid fa-building"></i> About Us
+            </div>
+            <h2 class="section-title">Your Trusted Paint Partner in Kaliakkavilai</h2>
+            <p>
+              <strong>AYZAL PAINTS</strong> provides quality Asian Paints products for homeowners, contractors, builders, interior designers, and commercial businesses. Customers can purchase premium paints and painting-related accessories at competitive wholesale and retail prices.
+            </p>
+            <p>
+              With years of localized expertise in Tamil Nadu's climate requirements, we guide you to choose the perfect paint finish, waterproofing solutions, wall putty, and durable exterior coatings for long-lasting vibrant walls.
+            </p>
+
+            <div class="about-feature-list">
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Asian Paints Emulsions</div>
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Waterproofing Chemicals</div>
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Wall Putty & Primers</div>
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Wood & Metal Enamels</div>
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Computerized Shade Tinting</div>
+              <div class="about-feature-item"><i class="fa-solid fa-check"></i> Contractor Supply Discounts</div>
+            </div>
+
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i> Request Store Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. PRODUCT CATEGORIES
+         ========================================================================== -->
+    <section class="section-padding" id="categories" style="background-color: var(--bg-white);">
+      <div class="container">
+        <div class="section-header gsap-reveal-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-layer-group"></i> Categories
+          </div>
+          <h2 class="section-title">Comprehensive Product Range</h2>
+          <p class="section-subtitle">Explore our full line of Asian Paints products and painting essentials crafted for interior, exterior, and heavy-duty structural applications.</p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- 1. Interior Wall Paints -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_interior.jpg" alt="Interior Wall Paints" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Interior Wall Paints</h3>
+              <p class="category-desc">Rich silk emulsions, smooth acrylic matt finishes, and washable interior paints for vibrant living spaces.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 2. Exterior Wall Paints -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_exterior.jpg" alt="Exterior Wall Paints" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Exterior Wall Paints</h3>
+              <p class="category-desc">Weather-resistant, anti-fungal exterior emulsions designed to withstand heavy rains and harsh sunlight.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 3. Primers -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_interior.jpg" alt="Wall Primers" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Wall Primers</h3>
+              <p class="category-desc">High-adhesion interior and exterior primers for optimal opacity, uniform coat finish, and long paint life.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 4. Enamels -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_interior.jpg" alt="Synthetic Enamels" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Synthetic Enamels</h3>
+              <p class="category-desc">High-gloss enamel coatings for metal gates, iron grills, doors, and window frames.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 5. Wood Finishes -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_interior.jpg" alt="Wood Finishes" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Wood Finishes</h3>
+              <p class="category-desc">Polyurethane varnishes, teak oils, and clear wood stains for protective gloss on furniture.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 6. Waterproofing Solutions -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_waterproofing.jpg" alt="Waterproofing Solutions" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Waterproofing Solutions</h3>
+              <p class="category-desc">Advanced damp-proof sealants, roof waterproofing coats, and crack sealers to prevent wall leaks.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 7. Wall Putty -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/cat_interior.jpg" alt="Acrylic Wall Putty" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Acrylic Wall Putty</h3>
+              <p class="category-desc">White cement-based smooth putty for defect-free wall leveling and surface preparation.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- 8. Painting Tools & Accessories -->
+          <div class="category-card gsap-reveal-cat">
+            <div class="category-img-box">
+              <img src="assets/images/hero_paint_shop.jpg" alt="Painting Tools & Accessories" width="300" height="180">
+            </div>
+            <div class="category-body">
+              <h3 class="category-title">Tools & Accessories</h3>
+              <p class="category-desc">Professional paint brushes, microfiber rollers, masking tapes, sandpaper, and mixing trays.</p>
+              <a href="#showcase" class="category-link">View Products <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. ASIAN PAINTS PRODUCT SHOWCASE
+         ========================================================================== -->
+    <section class="section-padding showcase-bg" id="showcase">
+      <div class="container">
+        <div class="section-header gsap-reveal-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-bucket"></i> Asian Paints Range
+          </div>
+          <h2 class="section-title">Asian Paints Product Showcase</h2>
+          <p class="section-subtitle">Wholesale & retail supply of genuine Asian Paints products. Contact us for bulk pricing and exact shade tinting options.</p>
+        </div>
+
+        <!-- Responsive Slider / Carousel Component -->
+        <div class="slider-container-wrapper gsap-reveal-product">
+          <div class="slider-container" id="productSlider" role="region" aria-roledescription="carousel" aria-label="Asian Paints Product Showcase Carousel" tabindex="0">
+            <div class="slider-track" id="sliderTrack">
+              <!-- Slide 1 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="1 of 8: Luxury Interior Emulsion">
+                <div class="product-card">
+                  <div class="product-badge">Top Seller</div>
+                  <div class="product-icon-area">
+                    <i class="fa-solid fa-paint-bucket"></i>
+                  </div>
+                  <h3 class="product-name">Luxury Interior Emulsion</h3>
+                  <div class="product-type">Asian Paints Range • Interior</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Finish:</span> <span>Rich Sheen / Matt</span></div>
+                    <div class="spec-item"><span class="spec-label">Coverage:</span> <span>140-160 sq.ft/L</span></div>
+                    <div class="spec-item"><span class="spec-label">Washability:</span> <span>High Scrub Resistance</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20I%20want%20price%20details%20for%20Luxury%20Interior%20Emulsion." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="2 of 8: Advanced Exterior Weatherguard">
+                <div class="product-card">
+                  <div class="product-badge">Weather Guard</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #e63946, #cb2d39);">
+                    <i class="fa-solid fa-house-chimney"></i>
+                  </div>
+                  <h3 class="product-name">Advanced Exterior Weatherguard</h3>
+                  <div class="product-type">Asian Paints Range • Exterior</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Protection:</span> <span>Anti-Algae & Dust Proof</span></div>
+                    <div class="spec-item"><span class="spec-label">Coverage:</span> <span>110-130 sq.ft/L</span></div>
+                    <div class="spec-item"><span class="spec-label">Warranty:</span> <span>Multi-year Weather Guard</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20I%20want%20price%20details%20for%20Exterior%20Weatherguard." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="3 of 8: Smart Waterproofing Sealer">
+                <div class="product-card">
+                  <div class="product-badge">Anti-Dampness</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #0284c7, #0369a1);">
+                    <i class="fa-solid fa-droplet-slash"></i>
+                  </div>
+                  <h3 class="product-name">Smart Waterproofing Sealer</h3>
+                  <div class="product-type">Asian Paints Range • Damp-Proof</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Application:</span> <span>Terrace & Damp Walls</span></div>
+                    <div class="spec-item"><span class="spec-label">Hydrostatic Pressure:</span> <span>Up to 7 Bar</span></div>
+                    <div class="spec-item"><span class="spec-label">Type:</span> <span>Liquid Polymer Base</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20I%20want%20quote%20for%20Waterproofing%20Sealer." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="4 of 8: Premium Acrylic Wall Putty">
+                <div class="product-card">
+                  <div class="product-badge">Smooth Finish</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #4b5563, #1f2937);">
+                    <i class="fa-solid fa-trowel"></i>
+                  </div>
+                  <h3 class="product-name">Premium Acrylic Wall Putty</h3>
+                  <div class="product-type">Asian Paints Range • Surface Prep</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Packaging:</span> <span>20kg & 40kg Bags</span></div>
+                    <div class="spec-item"><span class="spec-label">Feature:</span> <span>Extra White Smooth Finish</span></div>
+                    <div class="spec-item"><span class="spec-label">Coverage:</span> <span>15-18 sq.ft/kg (2 coats)</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20Bulk%20Wall%20Putty%20quote." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="5 of 8: Tractor Acrylic Distemper">
+                <div class="product-card">
+                  <div class="product-badge">Budget Choice</div>
+                  <div class="product-icon-area">
+                    <i class="fa-solid fa-paint-brush"></i>
+                  </div>
+                  <h3 class="product-name">Tractor Acrylic Distemper</h3>
+                  <div class="product-type">Asian Paints Range • Economy</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Ideal For:</span> <span>Rental & Budget Homes</span></div>
+                    <div class="spec-item"><span class="spec-label">Finish:</span> <span>Smooth Matt Finish</span></div>
+                    <div class="spec-item"><span class="spec-label">Sizes:</span> <span>2kg, 5kg, 10kg, 20kg</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20Distemper%20quote." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 6 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="6 of 8: High Sheen Synthetic Enamel">
+                <div class="product-card">
+                  <div class="product-badge">High Gloss</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #d97706, #b45309);">
+                    <i class="fa-solid fa-spray-can"></i>
+                  </div>
+                  <h3 class="product-name">High Sheen Synthetic Enamel</h3>
+                  <div class="product-type">Asian Paints Range • Metal & Wood</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Surface:</span> <span>Grills, Gates & Doors</span></div>
+                    <div class="spec-item"><span class="spec-label">Finish:</span> <span>Mirror Gloss</span></div>
+                    <div class="spec-item"><span class="spec-label">Durability:</span> <span>Rust & Scratch Proof</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20Synthetic%20Enamel%20quote." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 7 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="7 of 8: Ultima All Weather Protect">
+                <div class="product-card">
+                  <div class="product-badge">Extreme Duty</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #059669, #047857);">
+                    <i class="fa-solid fa-shield-virus"></i>
+                  </div>
+                  <h3 class="product-name">Ultima All Weather Protect</h3>
+                  <div class="product-type">Asian Paints Range • Exterior Premium</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Technology:</span> <span>Dirt Pickup Resistance</span></div>
+                    <div class="spec-item"><span class="spec-label">Coverage:</span> <span>120-140 sq.ft/L</span></div>
+                    <div class="spec-item"><span class="spec-label">Life Expectancy:</span> <span>7+ Years Protection</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20Ultima%20Weather%20Protect%20quote." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 8 -->
+              <div class="slider-slide" role="group" aria-roledescription="slide" aria-label="8 of 8: TruCare Multi Wall Primer">
+                <div class="product-card">
+                  <div class="product-badge">Essential Prep</div>
+                  <div class="product-icon-area" style="background: linear-gradient(135deg, #7c3aed, #5b21b6);">
+                    <i class="fa-solid fa-layer-group"></i>
+                  </div>
+                  <h3 class="product-name">TruCare Multi Wall Primer</h3>
+                  <div class="product-type">Asian Paints Range • Primer & Sealer</div>
+                  <div class="product-specs">
+                    <div class="spec-item"><span class="spec-label">Base:</span> <span>Water-Based Primer</span></div>
+                    <div class="spec-item"><span class="spec-label">Adhesion:</span> <span>Superior Paint Binding</span></div>
+                    <div class="spec-item"><span class="spec-label">Drying Time:</span> <span>Quick 30 Min Touch Dry</span></div>
+                  </div>
+                  <div class="product-card-footer">
+                    <a href="https://wa.me/919600202863?text=Hi%20AYZAL%20PAINTS!%20TruCare%20Primer%20quote." target="_blank" class="btn btn-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> Inquire Price
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="slider-controls-bar">
+              <button class="slider-btn slider-btn-prev" id="sliderPrevBtn" aria-label="Previous Slide">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+
+              <div class="slider-pagination" id="sliderPagination" role="tablist" aria-label="Product Showcase Slides"></div>
+
+              <button class="slider-btn slider-btn-next" id="sliderNextBtn" aria-label="Next Slide">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ==========================================================================
+         10. SERVICES SECTION
+         ========================================================================== -->
+    <section class="section-padding" id="services" style="background-color: var(--bg-white);">
+      <div class="container">
+        <div class="section-header gsap-reveal-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-screwdriver-wrench"></i> Services
+          </div>
+          <h2 class="section-title">Professional Store Services</h2>
+          <p class="section-subtitle">From selecting shades to supplying bulk orders for large residential compounds, AYZAL PAINTS supports you at every step.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-comments"></i></div>
+            <h3 class="service-title">Paint Product Consultation</h3>
+            <p class="service-desc">Expert technical advice on selecting the right moisture resistance, sheen level, and paint thickness for your building structure.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-swatchbook"></i></div>
+            <h3 class="service-title">Colour Selection Assistance</h3>
+            <p class="service-desc">Explore Asian Paints shade cards, physical colour visualizer books, and customized computerized shade tinting.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-truck-ramp-box"></i></div>
+            <h3 class="service-title">Bulk / Wholesale Orders</h3>
+            <p class="service-desc">Special wholesale price packages and direct scheduled delivery for contractors, builders, and large paint buyers.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-user-gear"></i></div>
+            <h3 class="service-title">Contractor & Builder Support</h3>
+            <p class="service-desc">Dedicated account assistance, credit support terms for registered painters, and project site supply tracking.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-brush"></i></div>
+            <h3 class="service-title">Painting Accessories</h3>
+            <p class="service-desc">Full inventory of high-density rollers, synthetic hair brushes, masking tapes, sandpapers, and protective sheets.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-clipboard-list"></i></div>
+            <h3 class="service-title">Project Requirements Estimation</h3>
+            <p class="service-desc">Free surface area measurement assistance and accurate paint quantity calculations to eliminate material wastage.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-droplet"></i></div>
+            <h3 class="service-title">Moisture & Leakage Inspection</h3>
+            <p class="service-desc">Diagnostic wall dampness testing and expert waterproofing site inspections before painting to prevent peeling.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-sliders"></i></div>
+            <h3 class="service-title">Computerized Shade Tinting</h3>
+            <p class="service-desc">Instant precision paint shade mixing using Asian Paints automated computerized tinting machines at our store.</p>
+          </div>
+
+          <div class="service-card gsap-reveal-service">
+            <div class="service-icon-box"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3 class="service-title">Doorstep Delivery & Dispatch</h3>
+            <p class="service-desc">Fast local delivery of paint pails, drums, putty bags, and tools across Kaliakkavilai and nearby project sites.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         11. WHY CHOOSE AYZAL PAINTS (Reference Pic-Pic Layout Style)
+         ========================================================================== -->
+    <section class="why-choose-section" id="why-us">
+      <div class="container">
+        <div class="why-main-card gsap-reveal-why">
+          <div class="why-split-grid">
+            <!-- Left Column: Arched Image with Badge Overlay -->
+            <div class="why-image-column">
+              <div class="why-image-wrapper">
+                <img src="assets/images/about_store.jpg" alt="AYZAL PAINTS Asian Paints Consultation Store" class="why-arch-img" width="500" height="520">
+                <div class="why-badge-overlay">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Content & 2x2 Features Grid -->
+            <div class="why-content-column">
+              <div class="why-tag-pill">
+                <span class="why-tag-square"></span>
+                <span>Why Choose Us?</span>
+              </div>
+
+              <h2 class="why-headline">When You Need It Most - Genuine Paint Care</h2>
+
+              <p class="why-description">
+                AYZAL PAINTS provides authentic Asian Paints products, wholesale rates, and personalized expert guidance for homeowners, painters, and commercial builders across Kaliakkavilai.
+              </p>
+
+              <!-- 2x2 Features Grid -->
+              <div class="why-features-grid">
+                <!-- Feature 1 -->
+                <div class="why-feature-item">
+                  <div class="why-feature-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                  </div>
+                  <div class="why-feature-text">
+                    <h3 class="why-feature-title">Genuine Quality</h3>
+                    <p class="why-feature-desc">100% factory-sealed Asian Paints emulsions direct from verified supply chains.</p>
+                  </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="why-feature-item">
+                  <div class="why-feature-icon">
+                    <i class="fa-solid fa-percent"></i>
+                  </div>
+                  <div class="why-feature-text">
+                    <h3 class="why-feature-title">Wholesale Pricing</h3>
+                    <p class="why-feature-desc">Unbeatable margin rates for bulk contractor supplies and home retail.</p>
+                  </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="why-feature-item">
+                  <div class="why-feature-icon">
+                    <i class="fa-solid fa-sliders"></i>
+                  </div>
+                  <div class="why-feature-text">
+                    <h3 class="why-feature-title">Shade Tinting</h3>
+                    <p class="why-feature-desc">Instant computerized paint color mixing & shade visualizer assistance.</p>
+                  </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="why-feature-item">
+                  <div class="why-feature-icon">
+                    <i class="fa-solid fa-truck-fast"></i>
+                  </div>
+                  <div class="why-feature-text">
+                    <h3 class="why-feature-title">Doorstep Supply</h3>
+                    <p class="why-feature-desc">Fast local dispatch of paint pails, primers, and putty across Kaliakkavilai.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         12. CUSTOMER TYPES
+         ========================================================================== -->
+    <section class="section-padding" id="customers" style="background-color: var(--bg-white);">
+      <div class="container">
+        <div class="section-header gsap-reveal-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-users"></i> Target Customers
+          </div>
+          <h2 class="section-title">Serving All Paint Requirements</h2>
+          <p class="section-subtitle">We cater to diverse customer groups across Kaliakkavilai and surrounding regions with custom solutions.</p>
+        </div>
+
+        <div class="customers-grid">
+          <div class="customer-card gsap-reveal-cust">
+            <div class="customer-icon"><i class="fa-solid fa-house-user"></i></div>
+            <h3 class="customer-name">Homeowners</h3>
+            <div class="customer-tag">Retail Paint & Advice</div>
+          </div>
+
+          <div class="customer-card gsap-reveal-cust">
+            <div class="customer-icon"><i class="fa-solid fa-user-ninja"></i></div>
+            <h3 class="customer-name">Contractors</h3>
+            <div class="customer-tag">Wholesale Rates</div>
+          </div>
+
+          <div class="customer-card gsap-reveal-cust">
+            <div class="customer-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+            <h3 class="customer-name">Builders</h3>
+            <div class="customer-tag">Bulk Construction</div>
+          </div>
+
+          <div class="customer-card gsap-reveal-cust">
+            <div class="customer-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h3 class="customer-name">Interior Designers</h3>
+            <div class="customer-tag">Shade Tinting</div>
+          </div>
+
+          <div class="customer-card gsap-reveal-cust">
+            <div class="customer-icon"><i class="fa-solid fa-city"></i></div>
+            <h3 class="customer-name">Commercial</h3>
+            <div class="customer-tag">Heavy Duty Coatings</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         13. OFFER / CTA BANNER
+         ========================================================================== -->
+    <section class="container section-padding">
+      <div class="cta-banner gsap-reveal-cta">
+        <h2 class="cta-title">Planning Your Next Painting Project?</h2>
+        <p class="cta-subheading">
+          Talk to <strong>AYZAL PAINTS</strong> for expert product recommendations, exact quantity estimations, and unbeatable wholesale pricing in Kaliakkavilai.
+        </p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/919600202863" target="_blank" class="btn btn-whatsapp" style="padding: 1rem 2.2rem; font-size: 1.1rem;" id="bannerWaBtn">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us Now
+          </a>
+          <a href="tel:+919600202863" class="btn btn-secondary" style="padding: 1rem 2.2rem; font-size: 1.1rem; background-color: var(--primary-navy-dark);" id="bannerCallBtn">
+            <i class="fa-solid fa-phone"></i> Call Store Directly
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         14. GOOGLE MAP / LOCATION & 15. CONTACT SECTION
+         ========================================================================== -->
+    <section class="section-padding" id="contact" style="background-color: var(--bg-light);">
+      <div class="container">
+        <div class="section-header gsap-reveal-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-map-location-dot"></i> Visit & Contact
+          </div>
+          <h2 class="section-title">Get in Touch with AYZAL PAINTS</h2>
+          <p class="section-subtitle">Visit our store in Kaliakkavilai or send us your project requirements for an instant quotation.</p>
+        </div>
+
+        <div class="location-contact-grid">
+          <!-- Store Location & Details Card -->
+          <div class="location-info-card gsap-reveal-location">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--primary-navy);">Store Location</h3>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-store"></i></div>
+              <div class="info-text">
+                <h4>AYZAL PAINTS</h4>
+                <p>Asian Paints Wholesale & Retail Store<br>Main Road, Kaliakkavilai, Kanyakumari District, Tamil Nadu, India</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="info-text">
+                <h4>Store Business Hours</h4>
+                <p>Monday - Saturday: 8:00 AM - 8:30 PM<br>Sunday: 9:00 AM - 1:30 PM</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="info-text">
+                <h4>Phone & WhatsApp</h4>
+                <p>Mobile: +91 96002 02863<br>WhatsApp: +91 96002 02863</p>
+              </div>
+            </div>
+
+            <!-- Interactive Google Maps View -->
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15797.108502390886!2d77.14088924294877!3d8.324905335198944!2m3!1f0!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05a76c8c459695%3A0xc00f074d28ef35b0!2sKaliakkavilai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                title="AYZAL PAINTS Kaliakkavilai Google Map"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Contact Enquiry Form -->
+          <div class="contact-form-card gsap-reveal-form">
+            <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--primary-navy);">Send Us an Enquiry</h3>
+
+            <form id="contactForm">
+              <div class="form-group" style="margin-bottom: 1.2rem;">
+                <label class="form-label" for="custName">Your Full Name *</label>
+                <input type="text" id="custName" class="form-input" placeholder="e.g. Ramesh Kumar" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.2rem;">
+                <label class="form-label" for="custPhone">Phone Number *</label>
+                <input type="tel" id="custPhone" class="form-input" placeholder="e.g. +91 98765 43210" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.2rem;">
+                <label class="form-label" for="custReq">Primary Requirement</label>
+                <select id="custReq" class="form-select">
+                  <option value="Home Interior Painting">Home Interior Painting</option>
+                  <option value="Home Exterior Painting">Home Exterior Painting</option>
+                  <option value="Wholesale Bulk Order (Contractor/Builder)">Wholesale Bulk Order (Contractor/Builder)</option>
+                  <option value="Waterproofing Solution">Waterproofing Solution</option>
+                  <option value="Colour Shade Tinting Consultation">Colour Shade Tinting Consultation</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.5rem;">
+                <label class="form-label" for="custMsg">Your Project Message or Details</label>
+                <textarea id="custMsg" class="form-textarea" rows="4" placeholder="Tell us about your wall area, preferred colours, or timeline..."></textarea>
+              </div>
+
+              <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button type="submit" class="btn btn-primary" style="flex: 1;" id="submitEnquiryBtn">
+                  <i class="fa-solid fa-paper-plane"></i> Send Enquiry
+                </button>
+                <a href="https://wa.me/919600202863" target="_blank" class="btn btn-whatsapp" style="flex: 1;">
+                  <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    <!-- ==========================================================================
+         15. INSPIRING IDEAS FOR YOU
+         ========================================================================== -->
+    <section class="section-padding inspiration-section" id="inspiration">
+      <div class="container">
+        <div class="section-header gsap-reveal-inspiration-header">
+          <div class="badge-pill">
+            <i class="fa-solid fa-lightbulb"></i> Colour & Style
+          </div>
+          <h2 class="section-title">Inspiring Ideas for You</h2>
+          <p class="section-subtitle">Discover colours, painting ideas and inspiration for your next project.</p>
+        </div>
+
+        <div class="inspiration-slider-wrapper gsap-reveal-inspiration-cards">
+          <div class="inspiration-slider" id="inspirationSlider" role="region" aria-roledescription="carousel" aria-label="Inspiring Ideas Carousel" tabindex="0">
+            <div class="inspiration-track" id="inspirationTrack">
+
+              <!-- Card 1: Living Room Colour Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="1 of 8: Living Room Colour Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/room_living.jpg" alt="Living Room Colour Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">LIVING ROOM</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Living Room Colour Ideas</h3>
+                    <p class="inspiration-card-desc">Create welcoming, warm living areas with modern multi-tone silk sheen emulsions.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 2: Bedroom Colour Inspiration -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="2 of 8: Bedroom Colour Inspiration">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/room_bedroom.jpg" alt="Bedroom Colour Inspiration AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">BEDROOM</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Bedroom Colour Inspiration</h3>
+                    <p class="inspiration-card-desc">Restful, soothing pastel palettes designed for relaxing master & guest bedrooms.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 3: Exterior Wall Colour Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="3 of 8: Exterior Wall Colour Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/cat_exterior.jpg" alt="Exterior Wall Colour Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">EXTERIOR</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Exterior Wall Colour Ideas</h3>
+                    <p class="inspiration-card-desc">Weather-resistant, dirt-pickup resistant exterior combinations built for longevity.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 4: Modern Home Colour Combinations -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="4 of 8: Modern Home Colour Combinations">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/cat_interior.jpg" alt="Modern Home Colour Combinations AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">INTERIOR COMBOS</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Modern Home Combinations</h3>
+                    <p class="inspiration-card-desc">Harmonious architectural wall accents, trim borders, and complementary tones.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 5: Interior Painting Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="5 of 8: Interior Painting Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/idea_kitchen.jpg" alt="Interior Painting Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">KITCHEN & DINING</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Interior Painting Ideas</h3>
+                    <p class="inspiration-card-desc">Washable, stain-resistant kitchen and dining area emulsions with rich finishes.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 6: Trending Colour Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="6 of 8: Trending Colour Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/idea_trending.jpg" alt="Trending Colour Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">TRENDING 2026</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Trending Colour Ideas</h3>
+                    <p class="inspiration-card-desc">Discover top-trending sage greens, earthy warm neutrals, and matte finishes.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 7: Kids Room Colour Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="7 of 8: Kids Room Colour Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/idea_kids.jpg" alt="Kids Room Colour Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">KIDS ROOM</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Kids Room Colour Ideas</h3>
+                    <p class="inspiration-card-desc">Vibrant, non-toxic, eco-friendly wall shades designed for playful children's rooms.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Card 8: Commercial Space Colour Ideas -->
+              <div class="inspiration-slide" role="group" aria-roledescription="slide" aria-label="8 of 8: Commercial Space Colour Ideas">
+                <article class="inspiration-card">
+                  <div class="inspiration-img-box">
+                    <img src="assets/images/idea_commercial.jpg" alt="Commercial Space Colour Ideas AYZAL PAINTS" class="inspiration-img" loading="lazy" width="400" height="300">
+                    <span class="inspiration-badge">COMMERCIAL</span>
+                  </div>
+                  <div class="inspiration-card-body">
+                    <h3 class="inspiration-card-title">Commercial Space Ideas</h3>
+                    <p class="inspiration-card-desc">Heavy-duty, professional accent wall solutions for offices, shops, and clinics.</p>
+                    <a href="#contact" class="inspiration-card-link">
+                      Explore Ideas <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="inspiration-controls-bar">
+              <button class="slider-btn slider-btn-prev" id="inspirationPrevBtn" aria-label="Previous Idea">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+              <div class="slider-pagination" id="inspirationPagination" role="tablist" aria-label="Inspiring Ideas Slides"></div>
+              <button class="slider-btn slider-btn-next" id="inspirationNextBtn" aria-label="Next Idea">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       16. FOOTER
+       ========================================================================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-about">
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="logo-icon">
+              <i class="fa-solid fa-fill-drip"></i>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: white;">AYZAL <span style="color: var(--brand-red);">PAINTS</span></span>
+              <span class="logo-subtitle" style="color: rgba(255,255,255,0.6);">Asian Paints Wholesale & Retail</span>
+            </div>
+          </div>
+          <p>
+            Your trusted local paint supplier in Kaliakkavilai, Tamil Nadu. Offering genuine Asian Paints emulsions, wall putty, primers, enamels, and waterproofing solutions at competitive prices.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook Page"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/919600202863" class="social-btn" aria-label="WhatsApp Store"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="tel:+919600202863" class="social-btn" aria-label="Call Store Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About AYZAL PAINTS</a>
+            <a href="#categories">Product Categories</a>
+            <a href="#showcase">Asian Paints Showcase</a>
+            <a href="#services">Services</a>
+            <a href="#inspiration">Inspiring Ideas</a>
+            <a href="#contact">Contact & Location</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Products -->
+        <div>
+          <h4 class="footer-col-title">Paint Products</h4>
+          <div class="footer-links">
+            <a href="#categories">Interior Wall Paints</a>
+            <a href="#categories">Exterior Weatherguard</a>
+            <a href="#categories">Acrylic Wall Putty</a>
+            <a href="#categories">Waterproofing Systems</a>
+            <a href="#categories">Wood & Metal Enamels</a>
+            <a href="#categories">Painting Accessories</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Store Location & Info -->
+        <div>
+          <h4 class="footer-col-title">Store Location</h4>
+          <div class="footer-links" style="gap: 1rem;">
+            <div style="display: flex; gap: 0.8rem; color: rgba(255,255,255,0.75);">
+              <i class="fa-solid fa-location-dot" style="color: #ffffff; margin-top: 3px;"></i>
+              <span>AYZAL PAINTS, Main Road, Kaliakkavilai, Tamil Nadu - 629153, India</span>
+            </div>
+            <div style="display: flex; gap: 0.8rem; color: rgba(255,255,255,0.75);">
+              <i class="fa-solid fa-phone" style="color: #ffffff;"></i>
+              <a href="tel:+919600202863">+91 96002 02863</a>
+            </div>
+            <div style="display: flex; gap: 0.8rem; color: rgba(255,255,255,0.75);">
+              <i class="fa-brands fa-whatsapp" style="color: #ffffff;"></i>
+              <a href="https://wa.me/919600202863">WhatsApp Store Enquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 AYZAL PAINTS. All Rights Reserved. Asian Paints Wholesale & Retail in Kaliakkavilai.
+        </div>
+        <div>
+          Designed for Premium Local Business Excellence
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons (WhatsApp & Call Now) -->
+  <div class="floating-quick-actions">
+    <a href="tel:+919600202863" class="floating-btn floating-call" aria-label="Call Store Now" id="floatingCallBtn">
+      <i class="fa-solid fa-phone"></i>
+      <span class="floating-tooltip">Call Store Now</span>
+    </a>
+    <a href="https://wa.me/919600202863" target="_blank" class="floating-btn floating-whatsapp" aria-label="WhatsApp Store Enquiry" id="floatingWaBtn">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="floating-tooltip">WhatsApp Enquiry</span>
+    </a>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
